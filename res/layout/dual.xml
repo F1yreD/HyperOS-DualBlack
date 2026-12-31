@@ -1,0 +1,12 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="horizontal" android:gravity="center_vertical">
+  <LinearLayout android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:orientation="vertical" android:gravity="center">
+    <TextView android:id="@+id/local_city" android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center" android:singleLine="true" android:textColor="#FF000000" android:textStyle="bold" android:textSize="16dp" android:text="洛杉矶"/>
+    <TextClock android:id="@+id/local_time" android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center" android:singleLine="true" android:includeFontPadding="false" android:textColor="#FF000000" android:textStyle="bold" android:textSize="42dp"/>
+    <TextClock android:id="@+id/local_date" android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center" android:singleLine="true" android:textColor="#FF000000" android:textStyle="bold" android:textSize="14dp"/>
+  </LinearLayout>
+  <LinearLayout android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:orientation="vertical" android:gravity="center">
+    <TextView android:id="@+id/resident_city" android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center" android:singleLine="true" android:textColor="#FF000000" android:textStyle="bold" android:textSize="16dp" android:text="北京"/>
+    <TextClock android:id="@+id/resident_time" android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center" android:singleLine="true" android:includeFontPadding="false" android:textColor="#FF000000" android:textStyle="bold" android:textSize="42dp"/>
+    <TextClock android:id="@+id/resident_date" android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center" android:singleLine="true" android:textColor="#FF000000" android:textStyle="bold" android:textSize="14dp"/>
+  </LinearLayout>
+</LinearLayout>
