@@ -32,3 +32,7 @@
 在仓库根目录执行 `./build.ps1`，脚本会运行规则测试、生成 APK 并验证签名，结果在 `build/DualBlack.apk`。
 
 首次构建会生成本地签名密钥。请妥善保管 `build/local.p12` 和 `build/key.txt`，不要提交或分享。自行构建使用不同签名，无法直接覆盖发布版。
+
+## 许可证
+
+本项目采用 [MIT 许可证](LICENSE)。Copyright (c) 2026 F1yreD.
